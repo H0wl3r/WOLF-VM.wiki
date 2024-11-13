@@ -4,7 +4,7 @@
 
 # WOLF Wiki
 
-- [VM Information](https://github.com/H0wl3r/WOLF-VM/wiki/Home)
+- [Wiki Home](https://github.com/H0wl3r/WOLF-VM/wiki)
 - [VM Information](https://github.com/H0wl3r/WOLF-VM/wiki/VM-Information)
 - WOLF Commands
 - WOLF Dashboards
