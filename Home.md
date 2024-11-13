@@ -4,8 +4,8 @@
 
 # WOLF Wiki
 
-- Wiki Home
-- VM Information
+- [VM Information](https://github.com/H0wl3r/WOLF-VM/wiki/Home)
+- [VM Information](https://github.com/H0wl3r/WOLF-VM/wiki/VM-Information)
 - WOLF Commands
 - WOLF Dashboards
 - Build Wolf VM
