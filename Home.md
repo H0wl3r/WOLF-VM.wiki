@@ -5,7 +5,7 @@
 # WOLF Wiki
 
 - Wiki Home
-- Virtual Machine Information
+- VM Information
 - WOLF Commands
 - WOLF Dashboards
 - Build Wolf VM
