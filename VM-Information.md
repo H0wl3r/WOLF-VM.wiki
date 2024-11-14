@@ -4,24 +4,33 @@
 
 # VM Information
 
-The VM was created using VMWare Workstation Pro 17 and is distributed with VMWare Tools installed.
-
+The VM was built using VMware Workstation Pro 17 and comes with VMware Tools pre-installed. WOLF-VM is a Windows 11-based virtual machine with TPM enabled for encryption.
+  
+> [!caution]
+> **VM Encryption password:**
+> ```
+> forensics
+> ```
+  
 ### Minimal Requirements
 
-| CPU       | 4 (2 Processors, 2 Cores) |
+| Field   |  Value |
 | --------- | ------------------------- |
-| **RAM**   | **8192 MB** (**8GB**)     |
-| **Space** | **100GB**                 |
+| CPU  | 4 (2 Processors, 2 Cores) |
+| RAM  | 8192 MB (8GB)     |
+| Space | 100GB            |
 
 ### Current Versions
 
-| **Version**  | **v1.0**       |
+| Field | Value |
 | ------------ | -------------- |
-| **OS**       | **Windows 11** |
-| **Elastic**  | **8.16.0**     |
-| **Hayabusa** | **2.18.0**     |
+| Version  | v1.0      |
+| OS       | Windows 11 |
+| Elastic  | 8.16.0 |
+| Hayabusa | 2.18.0  |
 ### Credentials
 
-| username | wolf      |
+| Field | Value |
 | -------- | --------- |
-| **password** | **forensics** |
+| Username | wolf      |
+| Password | forensics |
