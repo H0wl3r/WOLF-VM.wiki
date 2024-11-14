@@ -74,7 +74,7 @@ To ingest Hayabusa log files into Elastic for analysis:
 
 ### Command: `WOLF-Remove-All_logs`
 
-This command will not delete any log files and just removes the documents from the Elastic Indices.
+This command will not delete any log files and will just remove the documents from the Elastic Indices.
 
 ```
 WOLF-Remove-All_logs
