@@ -4,6 +4,17 @@
 
 # Releases
 <br>
+
+> [!caution]
+> The VM was built using VMware Workstation Pro 17 and comes with VMware Tools pre-installed. WOLF-VM is a Windows 11-based virtual machine with TPM enabled for encryption.
+>
+> **VM Encryption password:**
+> ```
+> forensics
+> ```
+
+<br>
+
   
 | Title           | Value                                                            |
 | --------------- | ---------------------------------------------------------------- |
