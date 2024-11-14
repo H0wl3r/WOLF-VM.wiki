@@ -4,6 +4,12 @@
 
 # WOLF Home
 
+> [!caution]
+> **VM Encryption password:**
+> ```
+> forensics
+> ```
+
 > [!important]
 > **Allow 5-10 minutes for Elastic services to start.**<br>
 > **Dashboards contain images that require internet access.**<br>
