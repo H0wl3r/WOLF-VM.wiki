@@ -3,18 +3,26 @@
 </p>
 
 # WOLF VM Requirements
+<br>
 
-| RAM     | 8192MB                    |
-| ------- | ------------------------- |
-| **CPU** | **2 Processors, 2 Cores** |
-| **NIC** | **NAT - disconnected**    |
-| **HDD** | **100GB**                 |
+| Field | Value |
+| ------- | -----------------|
+| RAM     | 8192MB           |
+| CPU | 2 Processors, 2 Cores|
+| NIC | NAT - disconnected   |
+| HDD | 100GB                |
+<br>
+
 # WOLF SET UP
+<br>
 
-**_NOTE:_** Install Windows disconnected from the internet
+> [!note]
+> Install Windows disconnected from the internet
+<br>
 
 1. Install windows
-	1. `User: WOLF  Pass: no password`
+	1. `User: WOLF`
+	2. `Pass: <no password set>`
 2. Install both UK and US language packs 
 3. Install VMware tools
 4. Run Chris Titus winutil - github.com/ChrisTitusTech/winutil 
