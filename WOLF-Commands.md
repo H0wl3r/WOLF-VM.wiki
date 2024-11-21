@@ -26,9 +26,9 @@ To ingest Windows Event Log files (`.evtx` format) into Elastic for analysis:
 
 ### Command: `WOLF-Import-Hayabusa_logs`
 
-To ingest Hayabusa log files into Elastic for analysis:
+Automate analysis of Windows `.evtx` logs with Hayabusa and automatically ingest into Elastic:
 
-1. **Prepare Log Files**: Place your EVTX log files in the directory:
+1. **Prepare Log Files**: Place your `.evtx` log files in the directory:
 
     `C:\WOLF\Logs\WinLogs`
 
