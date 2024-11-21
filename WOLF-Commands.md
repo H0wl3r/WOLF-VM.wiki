@@ -30,7 +30,7 @@ To ingest Hayabusa log files into Elastic for analysis:
 
 1. **Prepare Log Files**: Place your EVTX log files in the directory:
 
-    `C:\WOLF\Logs\WinLogs
+    `C:\WOLF\Logs\WinLogs`
 
 2. **Run the Import Command**: Execute the following command to process all `.evtx` files in the directory with `Hayabusa`:
    
