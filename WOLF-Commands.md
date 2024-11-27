@@ -50,9 +50,9 @@ Automate analysis of Windows `.evtx` logs with Hayabusa and ingest into Elastic:
 
 ### Command: `WOLF-Import-PCAP`
 
-To ingest PCAP log files into Elastic for analysis:
+To ingest `.pcap` files into Elastic for analysis:
 
-1. **Prepare Log Files**: Place your PCAP log files in the directory:
+1. **Prepare PCAP Files**: Place your `.pcap` files in the directory:
 
 	 `C:\WOLF\Logs\PCAP`
 
