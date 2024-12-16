@@ -41,9 +41,11 @@ irm "https://christitus.com/win" | iex
 	2. Cloud Delivered Protection
 	3. Automatic Sample Submission
 	4. Tamper Protection
-8. Run `wolf_install.ps1`
+8. `gpedit.msc` - Enable Turn Off Microsoft Defender
+	1. `Computer Configuration > Administrative Templates > Windows Components > Microsoft Defender Antivirus > Turn off Microsoft Defender Antivirus`
+9. Run `wolf_install.ps1`
 ```
-iex (iwr -Uri "https://raw.githubusercontent.com/H0wl3r/WOLF-VM/refs/heads/main/wolfvm_install.ps1").Content
+ Set-ExecutionPolicy bypass -f ; iex (iwr -Uri "https://raw.githubusercontent.com/H0wl3r/WOLF-VM/refs/heads/main/wolfvm_install.ps1").Content
 ```
 
 # Troubleshooting
