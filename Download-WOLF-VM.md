@@ -30,6 +30,6 @@
 > [!note]
 > *WOLF-VM is provided as a community resource*
 >
-> ![Download](https://raw.githubusercontent.com/H0wl3r/WOLF-VM/refs/heads/main/Images/download.png)  &nbsp;&nbsp;**[Download WOLF-VM](https://drive.google.com/file/d/1uIvgwGKXyDV2JWd3qruSlQ15OZTM3CFg/view?usp=drive_link)**
+> ![Download](https://raw.githubusercontent.com/H0wl3r/WOLF-VM/refs/heads/main/Images/download.png)  &nbsp;&nbsp;**[Download WOLF-VM](https://drive.google.com/file/d/1iQZbdMtyhGpaNJU2g2XfyXoG4lI2HQM-/view?usp=sharing)**
 
 
